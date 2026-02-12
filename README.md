@@ -48,7 +48,7 @@ A Go-based digital wallet application allowing users to register, login, check b
   - Headers: `Authorization: Bearer <token>`
   - Body: `{ "amount": 500 }`
 
-- **Deposit** (Bonus for testing)
+- **Deposit**
   - `POST /wallet/deposit`
   - Headers: `Authorization: Bearer <token>`
   - Body: `{ "amount": 1000 }`
